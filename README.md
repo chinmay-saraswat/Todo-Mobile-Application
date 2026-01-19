@@ -1,4 +1,39 @@
-# Welcome to your Expo app 👋
+# 📱 Todo App 👋
+
+A modern **Todo application** built with **Expo**, **TypeScript**, and **Convex**, featuring **dark mode** and a clean UI.
+
+---
+
+## ✨ Features
+
+- ✅ Create, delete todos
+- 🌙 Light & Dark mode support
+- 🔄 Real-time data with Convex
+- 📱 Cross-platform (Android & iOS)
+- ⚡ Fast and simple UI
+
+---
+A modern **Todo application** built with **Expo**, **TypeScript**, and **Convex**, featuring **dark mode** and a clean UI.
+
+---
+
+## ✨ Features
+
+- ✅ Create, delete todos
+- 🌙 Light & Dark mode support
+- 🔄 Real-time data with Convex
+- 📱 Cross-platform (Android & iOS)
+- ⚡ Fast and simple UI
+
+---
+
+
+## 📸 App Screenshots
+
+| Light Mode | Dark Mode |
+|-----------|-----------|
+| ![Home screen](./screenshots/Todos.jpeg) | ![Home screen Dark](./screenshots/TodosDarkMode.jpeg) |
+| ![Settings screen](./screenshots/settings.jpeg) | ![Settings screen Dark](./screenshots/settingsDarkMode.jpeg) |
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
