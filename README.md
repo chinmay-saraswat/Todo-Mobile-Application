@@ -13,6 +13,7 @@ A modern **Todo application** built with **Expo**, **TypeScript**, and **Convex*
 - ⚡ Fast and simple UI
 
 ---
+
 A modern **Todo application** built with **Expo**, **TypeScript**, and **Convex**, featuring **dark mode** and a clean UI.
 
 ---
@@ -27,13 +28,12 @@ A modern **Todo application** built with **Expo**, **TypeScript**, and **Convex*
 
 ---
 
-
 ## 📸 App Screenshots
 
-| Light Mode | Dark Mode |
-|-----------|-----------|
-| ![Home screen](./screenshots/Todos.jpeg) | ![Home screen Dark](./screenshots/TodosDarkMode.jpeg) |
-| ![Settings screen](./screenshots/settings.jpeg) | ![Settings screen Dark](./screenshots/settingsDarkMode.jpeg) |
+| Light Mode                                            | Dark Mode                                                     |
+| ----------------------------------------------------- | ------------------------------------------------------------- |
+| <img src="./screenshots/Todos.jpeg" width="250" />    | <img src="./screenshots/TodosDarkMode.jpeg" width="250" />    |
+| <img src="./screenshots/settings.jpeg" width="250" /> | <img src="./screenshots/settingsDarkMode.jpeg" width="250" /> |
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
